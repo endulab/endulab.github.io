@@ -1,0 +1,30 @@
+
+/* Project cards */
+.card {
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  border-radius: 12px;
+  background-color: var(--bg-subtle);
+  padding: 18px;
+  transition: border-color 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--links);
+}
+
+/* Separators inside cards */
+.card hr {
+  border-top: 1px solid var(--text-secondary);
+  opacity: 0.3;
+}
+
+/* Navigation */
+.horizontal-list {
+  padding-bottom: 12px;
+}
+
+/* Footer separator */
+.dashed {
+  border-top: 1px dashed var(--text-secondary);
+  opacity: 0.5;
+}
