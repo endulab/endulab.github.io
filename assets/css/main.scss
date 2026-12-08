@@ -1,0 +1,41 @@
+
+---
+---
+
+@use "moonwalk";
+@use "list";
+@use "syntax";
+
+/* Karty projektów */
+.card {
+  border: 1px solid var(--text-secondary);
+  border-radius: 12px;
+  padding: 18px;
+  background: var(--bg-secondary);
+  transition: background-color 0.2s ease;
+}
+
+.card:hover {
+  background: var(--bg-subtle);
+}
+
+.card hr {
+  border: 0;
+  border-top: 1px solid var(--text-secondary);
+  opacity: 0.3;
+}
+
+/* Menu */
+header .horizontal-list {
+  padding-bottom: 12px;
+}
+
+.dashed {
+  border-top: 1px dashed var(--text-secondary);
+  opacity: 0.5;
+}
+
+/* Linki w kartach */
+.card a {
+  text-decoration: none;
+}
