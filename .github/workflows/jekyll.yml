@@ -36,6 +36,16 @@ jobs:
 
       - name: Build site
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+
+        
+      - name: Inspect generated CSS
+        run: |
+          echo "=== Generated CSS ==="
+          find _site/assets -type f
+          echo "=== Red background test ==="
+          grep -n "#ff0000" _site/assets/css/main.css || echo "RED NOT FOUND"
+          echo "=== Custom card test ==="
+          grep -n "#d1d5db" _site/assets/css/main.css || echo "CARD NOT FOUND"
       
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
