@@ -6,9 +6,9 @@
 @use "list";
 @use "syntax";
 
-/* Karty projektów */
 .card {
-  border: 1px solid var(--text-secondary);
+  border: 1px solid #d1d5db !important;
+  background-color: #f8fafc !important;
   border-radius: 12px;
   padding: 18px;
   background: var(--bg-secondary);
@@ -25,7 +25,6 @@
   opacity: 0.3;
 }
 
-/* Menu */
 header .horizontal-list {
   padding-bottom: 12px;
 }
@@ -35,7 +34,6 @@ header .horizontal-list {
   opacity: 0.5;
 }
 
-/* Linki w kartach */
 .card a {
   text-decoration: none;
 }
