@@ -1,0 +1,34 @@
+navbar_entries:
+  - title: home
+    url: /
+
+  - title: about
+    url: /about/
+
+  - title: github
+    url: https://github.com/endulab
+
+project_entries:
+  - title: Project 1
+    desc: My first project
+    url: https://github.com/endulab
+    highlight: WIP
+
+  - title: Project 2
+    desc: Another interesting project
+    url: https://github.com/endulab
+
+  - title: Project 3
+    desc: More coming soon
+    url: https://github.com/endulab
+
+  - title: Project 4
+    desc: Something interesting
+    url: https://github.com/endulab
+
+footer_entries:
+  - title: github
+    url: https://github.com/endulab
+
+  - title: feed
+    url: /feed.xml
