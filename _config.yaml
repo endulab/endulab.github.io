@@ -1,0 +1,26 @@
+title: endulab
+author: endulab
+description: >
+  I am cooking some code
+
+remote_theme: abhinavs/moonwalk
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+theme_config:
+  appearance: "auto"
+  back_home_text: "← back"
+  date_format: "%Y-%m-%d"
+  show_description: true
+  show_navbar: true
+  show_footer: true
+  show_copyright: true
+  show_projects: true
+  show_blog: true
+  show_old_projects: false
+  show_misc_list: false
+  home:
+    title_projects: Selected Projects
+    title_blog: Articles
